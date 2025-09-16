@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Le Laurier - Fort-de-France</title>
+  <meta name="description" content="Le Laurier, restaurant à Fort-de-France. Saveurs créoles raffinées, produits frais et locaux. Réservez votre table dès maintenant.">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --vert-laurier: #4C6F57;
+      --or: #C9A227;
+      --blanc: #FAFAF7;
+      --noir: #1E2A24;
+      --gris: #E7ECE9;
+    }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--blanc);
+      color: var(--noir);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--vert-laurier);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1604908177201-dc06c0c7be9d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 8rem 2rem;
+    }
+    .hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn-primary {
+      background: var(--or);
+      color: var(--noir);
+    }
+    .btn-secondary {
+      background: white;
+      color: var(--vert-laurier);
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      color: var(--vert-laurier);
+    }
+    .menu-item {
+      border-bottom: 1px solid var(--gris);
+      padding: 1rem 0;
+      display: flex;
+      justify-content: space-between;
+    }
+    footer {
+      background: var(--noir);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Le Laurier</h1>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#menu">Menu</a>
+      <a href="#reservations">Réservations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Saveurs créoles & raffinement</h2>
+    <p>Au cœur de Fort-de-France</p>
+    <a href="#reservations" class="btn btn-primary">Réserver une table</a>
+    <a href="#menu" class="btn btn-secondary">Voir le menu</a>
+  </section>
+
+  <!-- À propos -->
+  <section id="about">
+    <h3>À propos</h3>
+    <p>Bienvenue au <strong>Laurier</strong>, un restaurant où la tradition créole rencontre l’élégance moderne. 
+    Nos plats sont préparés avec des produits frais, issus de la pêche et des marchés locaux, pour offrir une expérience authentique et raffinée.</p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <h3>Notre carte</h3>
+    <div class="menu-item">
+      <span>Accras de morue</span>
+      <span>9 €</span>
+    </div>
+    <div class="menu-item">
+      <span>Colombo de poulet fermier</span>
+      <span>19 €</span>
+    </div>
+    <div class="menu-item">
+      <span>Fricassée de lambis</span>
+      <span>26 €</span>
+    </div>
+    <div class="menu-item">
+      <span>Banane flambée au rhum vieux</span>
+      <span>9 €</span>
+    </div>
+  </section>
+
+  <!-- Réservations -->
+  <section id="reservations">
+    <h3>Réservations</h3>
+    <p>Réservez facilement votre table :</p>
+    <form>
+      <label>Nom :</label><br>
+      <input type="text" required><br><br>
+      <label>Téléphone :</label><br>
+      <input type="tel" required><br><br>
+      <label>Date :</label><br>
+      <input type="date" required><br><br>
+      <label>Heure :</label><br>
+      <input type="time" required><br><br>
+      <label>Nombre de personnes :</label><br>
+      <input type="number" min="1" required><br><br>
+      <button type="submit" class="btn btn-primary">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h3>Contact & Accès</h3>
+    <p><strong>Adresse :</strong> Fort-de-France, Martinique</p>
+    <p><strong>Téléphone :</strong> +596 XX XX XX XX</p>
+    <p><strong>Email :</strong> contact@lelaurier-mq.com</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.61637492232!2d-61.074!3d14.610!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c4033d45f17c2a1%3A0x0!2zMTTCsDM2JzM2LjAiTiA2McKwMDQnMjYuMCJX!5e0!3m2!1sfr!2smq!4v1700000000000" 
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Restaurant Le Laurier – Fort-de-France</p>
+    <p>L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
+  </footer>
+
+</body>
+</html>
